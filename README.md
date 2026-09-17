@@ -147,7 +147,8 @@ It focuses on **what actually works** when you’re trying to:
 - [VanHack](https://vanhack.com/) `[Intermediate]`
 
 ### Resume & GitHub
-- [Resume Worded](https://resumeworded.com/) `[Beginner]`  
+- [Resume Worded](https://resumeworded.com/) `[Beginner]`
+- [ResumeAI](https://withresumeai.com/) `[Beginner]` — free ATS resume checker (3/day anonymous, 10/day free account) + State of ATS 2026 (738 employers; Workday 37.9%)  
 - [Enhancv](https://enhancv.com/) `[Beginner]`  
 - [GitHub Profile Guide](https://docs.github.com/en/get-started/exploring-projects-on-github/building-a-strong-profile) `[Beginner]`
 
